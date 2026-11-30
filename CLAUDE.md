@@ -105,3 +105,7 @@ docs/ai-mailbox/
 - 프로젝트 소스는 `Assets/Script`, 장구 모드는 `Assets/Script/JangGuRhythm`, 씬·프리팹은 `Assets/Scenes`와 `Assets/Prefabs`에 있다. 장구 모드는 사방치기와 독립 유지한다.
 - 패키지 버전은 `Packages/manifest.json`을 기준으로 확인한다. 확인된 CLI 빌드·테스트 명령이 없다면 Unity Editor 컴파일·Console·Play Mode 결과를 구분해 보고한다.
 - 프로토타입 연결 작업은 `Assets/Script/사방치기_프로토타입_구현_가이드.md`를 참고한다. `Assets` 파일의 이동·삭제 시 `.meta`를 함께 처리한다.
+
+
+## 인수인계 (2026-11-30)
+계정 이전 인수인계 문서: @HANDOFF.md
